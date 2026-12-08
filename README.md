@@ -124,6 +124,22 @@ xauusd-mtf-strategy-lab/
 
 Raw market data and newly generated backtest outputs are excluded from Git by `.gitignore`. Add your own data locally; do not publish broker-proprietary or licensed market data unless you have permission.
 
+## Data Source
+
+The historical XAU/USD (Gold vs US Dollar) price data used in this project was sourced from Kaggle:
+
+- **Dataset:** [XAU/USD Gold Price Historical Data (2004–2024)](https://www.kaggle.com/datasets/novandraanugrah/xauusd-gold-price-historical-data-2004-2024)
+- **Platform:** Kaggle
+- **Contributor:** novandraanugrah
+- **Asset:** XAU/USD (Gold)
+- **Coverage:** 2004–2024
+
+The dataset was used for historical analysis, strategy development, and backtesting across multiple timeframes.
+
+**Note:** The original market data is not included in this repository due to its large file size. Users must obtain the dataset from the original Kaggle source before running the backtesting scripts.
+
+Please refer to the original Kaggle dataset page for its licensing and usage terms.
+
 ## Minimum system requirements
 
 | Component | Minimum | Recommended |
