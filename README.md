@@ -279,7 +279,7 @@ See the [LICENSE](LICENSE) file for licensing information.
 ---
 
 <p align="center">
-  **TraceGuard V2**
+  **Aurum MTF**
   <br/>
-  <i>Making confidential document distribution more traceable.</i>
+  <i>**“Engineering data-driven, multi-timeframe strategies for the gold market.”**</i>
 </p>
