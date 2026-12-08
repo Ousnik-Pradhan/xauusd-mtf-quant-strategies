@@ -274,4 +274,12 @@ Issues and pull requests are welcome for bug fixes, clearer documentation, data-
 
 ## License
 
-MIT
+See the [LICENSE](LICENSE) file for licensing information.
+
+---
+
+<p align="center">
+  **TraceGuard V2**
+  <br/>
+  <i>Making confidential document distribution more traceable.</i>
+</p>
