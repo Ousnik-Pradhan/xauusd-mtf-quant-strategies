@@ -279,7 +279,7 @@ See the [LICENSE](LICENSE) file for licensing information.
 ---
 
 <p align="center">
-  **Aurum MTF**
+  Aurum MTF
   <br/>
   <i>Engineering data-driven, multi-timeframe strategies for the gold market.</i>
 </p>
