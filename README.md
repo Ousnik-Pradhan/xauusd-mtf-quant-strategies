@@ -14,7 +14,7 @@ Aurum MTF explores how higher-timeframe market context, lower-timeframe entry co
 - Starting balance used in the supplied research runs: **$10,000**.
 - Strategy versions included: **V2, V3, V4, V5 and V6**.
 - Main implementation language: Python.
-- Minimum system memory: **16 GB RAM**.
+- Minimum system memory: **12 GB RAM**.
 
 ## How the strategy works
 
@@ -100,7 +100,7 @@ xauusd-mtf-strategy-lab/
 ├── requirements.txt
 ├── .gitignore
 ├── data/
-│   └── README.md                 # where to place your own OHLC CSV files
+│   └── #put the .csv files here
 ├── strategies/
 │   ├── xau_mtf_v2.py
 │   ├── xau_mtf_v3.py
@@ -129,7 +129,7 @@ Raw market data and newly generated backtest outputs are excluded from Git by `.
 | Component | Minimum | Recommended |
 |---|---|---|
 | Operating system | 64-bit Windows 10/11, macOS or Linux | 64-bit desktop OS |
-| RAM | **16 GB** | 32 GB for long, dense 1-minute histories |
+| RAM | **8 GB** | 16 GB for long, dense 1-minute histories |
 | CPU | 4-core 64-bit processor | 6–8 modern cores |
 | Storage | 5 GB free, plus space for OHLC data and outputs | SSD with additional data space |
 | Python | Python 3.10 or newer | Python 3.11 or newer |
@@ -258,9 +258,4 @@ Issues and pull requests are welcome for bug fixes, clearer documentation, data-
 
 ## License
 
-No open-source license is included yet. Until a license is added, standard copyright applies; public visibility on GitHub does not automatically grant permission to reuse, modify or redistribute the code. Choose and add a license before inviting external reuse.
-
----
-
-**Project name:** Aurum MTF  
-**Suggested GitHub repository:** `xauusd-mtf-strategy-lab`
+MIT
